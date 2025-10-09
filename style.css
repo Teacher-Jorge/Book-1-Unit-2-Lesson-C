@@ -80,7 +80,7 @@ body {
     display: grid;
     position: absolute;
     top: 120px;
-    left: 200px;
+    left: 250px;
     font-family: 'bangers';
     font-size: 30px;
     text-shadow: 1px 1px 1px black;
@@ -93,7 +93,7 @@ body {
     display: grid;
     position: absolute;
     top: 390px;
-    left: 200px;
+    left: 250px;
     font-family: 'bangers';
     font-size: 30px;
     text-shadow: 1px 1px 1px black;
@@ -106,7 +106,7 @@ body {
     display: grid;
     position: absolute;
     top: 660px;
-    left: 200px;
+    left: 250px;
     font-family: 'bangers';
     font-size: 30px;
     text-shadow: 1px 1px 1px black;
@@ -119,7 +119,7 @@ body {
     display: grid;
     position: absolute;
     top: 120px;
-    left: 1450px;
+    left: 1420px;
     font-family: 'bangers';
     font-size: 30px;
     text-shadow: 1px 1px 1px black;
@@ -132,7 +132,7 @@ body {
     display: grid;
     position: absolute;
     top: 390px;
-    left: 1450px;
+    left: 1420px;
     font-family: 'bangers';
     font-size: 30px;
     text-shadow: 1px 1px 1px black;
@@ -145,7 +145,7 @@ body {
     display: grid;
     position: absolute;
     top: 660px;
-    left: 1450px;
+    left: 1420px;
     font-family: 'bangers';
     font-size: 30px;
     text-shadow: 1px 1px 1px black;
